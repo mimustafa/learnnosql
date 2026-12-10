@@ -7,6 +7,8 @@ This project teaches MongoDB by comparing the same eHealth clinical-trial platfo
 - FastAPI: one backend exposing both database implementations.
 - React: one UI that shows both results side by side.
 
+![Application architecture: one frontend and API comparing MongoDB and PostgreSQL](docs/application-architecture.svg)
+
 ## Domain
 
 The example is a remote clinical trial / eHealth study platform. A study has sites, consent requirements, visit schedule, participants, wearable/device readings, questionnaires, adverse events, and follow-up visits.
