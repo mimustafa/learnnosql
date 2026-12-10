@@ -9,6 +9,8 @@ This project compares two ways to model the same eHealth clinical-trial platform
 
 The goal is not to prove that one database is always better. The goal is to connect database design choices to access patterns, constraints, updates, schema evolution, indexing, and reporting.
 
+![Application architecture: one frontend and API comparing MongoDB and PostgreSQL](application-architecture.svg)
+
 ## Domain Model
 
 The example is a remote clinical trial for blood pressure coaching. A study has:

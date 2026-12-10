@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1110" viewBox="0 0 1600 1110" role="img" aria-labelledby="title description">
+  <title id="title">One clinical trial application, two database models</title>
+  <desc id="description">A React frontend talks to one FastAPI backend. The backend has separate routes for MongoDB and PostgreSQL. MongoDB stores a participant and nested visits as a document; PostgreSQL stores related records in tables. The demo seeds and queries both databases separately, and displays results side by side.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#62748c"/>
+    </marker>
+    <style>
+      .title { font: 700 45px system-ui, sans-serif; fill: #10233d; }
+      .subtitle { font: 23px system-ui, sans-serif; fill: #465a73; }
+      .eyebrow { font: 700 16px system-ui, sans-serif; letter-spacing: 2px; fill: #526882; }
+      .heading { font: 700 28px system-ui, sans-serif; fill: #10233d; }
+      .body { font: 21px system-ui, sans-serif; fill: #344a63; }
+      .small { font: 18px system-ui, sans-serif; fill: #465a73; }
+      .code { font: 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #17314b; }
+      .label { font: 700 18px system-ui, sans-serif; fill: #344a63; }
+      .line { fill: none; stroke: #62748c; stroke-width: 3; marker-start: url(#arrow); marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1110" fill="#f3f6fa"/>
+  <text x="800" y="61" text-anchor="middle" class="title">One application, two ways to store data</text>
+  <text x="800" y="98" text-anchor="middle" class="subtitle">Same domain: a remote clinical trial with participants, visits and measurements</text>
+
+  <rect x="200" y="135" width="1200" height="120" rx="18" fill="#ffffff" stroke="#d7e1ed" stroke-width="2"/>
+  <rect x="225" y="157" width="86" height="76" rx="14" fill="#e7edff"/>
+  <text x="268" y="205" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#405bc8">UI</text>
+  <text x="335" y="177" class="eyebrow">FRONTEND</text>
+  <text x="335" y="214" class="heading">React</text>
+  <text x="580" y="211" class="body">Shows the two database results side by side</text>
+
+  <path class="line" d="M 800 264 L 800 309"/>
+  <rect x="665" y="273" width="270" height="28" rx="14" fill="#f3f6fa"/>
+  <text x="800" y="293" text-anchor="middle" class="small">HTTP requests / JSON responses</text>
+
+  <rect x="200" y="320" width="1200" height="130" rx="18" fill="#ffffff" stroke="#d7e1ed" stroke-width="2"/>
+  <rect x="225" y="345" width="86" height="80" rx="14" fill="#e6f4f3"/>
+  <text x="268" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="23" fill="#08786f">API</text>
+  <text x="335" y="363" class="eyebrow">BACKEND</text>
+  <text x="335" y="400" class="heading">FastAPI</text>
+  <text x="580" y="398" class="body">One backend, separate routes for each database</text>
+
+  <path class="line" d="M 490 460 L 490 525"/>
+  <path class="line" d="M 1110 460 L 1110 525"/>
+  <rect x="327" y="475" width="326" height="31" rx="15" fill="#e5f4eb"/>
+  <text x="490" y="497" text-anchor="middle" class="code">/api/mongo/...</text>
+  <rect x="947" y="475" width="326" height="31" rx="15" fill="#e8efff"/>
+  <text x="1110" y="497" text-anchor="middle" class="code">/api/postgres/...</text>
+
+  <rect x="80" y="540" width="720" height="440" rx="20" fill="#ffffff" stroke="#a8d7ba" stroke-width="2"/>
+  <rect x="80" y="540" width="720" height="83" rx="20" fill="#e5f4eb"/>
+  <rect x="80" y="603" width="720" height="20" fill="#e5f4eb"/>
+  <text x="110" y="575" class="eyebrow">DOCUMENT DATABASE</text>
+  <text x="110" y="609" class="heading">MongoDB</text>
+  <text x="110" y="660" class="body">A participant document embeds its visits:</text>
+  <rect x="110" y="681" width="660" height="202" rx="12" fill="#f3f8f4"/>
+  <text x="132" y="714" class="code">{</text>
+  <text x="154" y="743" class="code">"participant_id": "P-1001",</text>
+  <text x="154" y="772" class="code">"visits": [{</text>
+  <text x="176" y="801" class="code">"visit_code": "baseline",</text>
+  <text x="176" y="830" class="code">"measurements": { "systolic_bp": 151 }</text>
+  <text x="154" y="859" class="code">}]</text>
+  <text x="132" y="881" class="code">}</text>
+  <text x="110" y="924" class="label">Read the participant and nested timeline together.</text>
+  <text x="110" y="954" class="small">Queries can target nested fields and arrays.</text>
+
+  <rect x="820" y="540" width="700" height="440" rx="20" fill="#ffffff" stroke="#b5c9f3" stroke-width="2"/>
+  <rect x="820" y="540" width="700" height="83" rx="20" fill="#e8efff"/>
+  <rect x="820" y="603" width="700" height="20" fill="#e8efff"/>
+  <text x="850" y="575" class="eyebrow">RELATIONAL DATABASE</text>
+  <text x="850" y="609" class="heading">PostgreSQL</text>
+  <text x="850" y="660" class="body">Related data is stored in separate tables:</text>
+  <rect x="850" y="681" width="640" height="202" rx="12" fill="#f3f6fc"/>
+  <text x="875" y="717" class="code" font-weight="700">participants</text>
+  <text x="875" y="745" class="code">P-1001</text>
+  <path d="M 1008 738 L 1035 738" stroke="#7890b4" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1050" y="717" class="code" font-weight="700">visits</text>
+  <text x="1050" y="745" class="code">baseline</text>
+  <text x="1050" y="779" class="code">participant: P-1001</text>
+  <path d="M 1122 792 L 1122 810" stroke="#7890b4" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1050" y="837" class="code" font-weight="700">measurements</text>
+  <text x="1050" y="865" class="code">systolic_bp: 151</text>
+  <text x="850" y="924" class="label">Queries reconstruct the participant timeline.</text>
+  <text x="850" y="954" class="small">Foreign keys connect rows; SQL supports joins.</text>
+
+  <rect x="80" y="1005" width="1440" height="74" rx="15" fill="#e7edf5"/>
+  <text x="800" y="1034" text-anchor="middle" class="label">Same domain and comparable results &#x2014; different storage models and queries.</text>
+  <text x="800" y="1062" text-anchor="middle" class="small">The demo seeds both databases separately; changes to one are not automatically synced to the other.</text>
+</svg>
